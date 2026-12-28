@@ -1,12 +1,12 @@
 # Hi, I'm Kipruto Abel 👋
 
-### Software Developer | AI Application Developer | Technology Entrepreneur | CAD & 3D Enthusiast
+### Software Developer | AI Application Developer | Technology Entrepreneur
 
 Welcome to my GitHub profile!
 
-I'm an Information Technology professional and technology entrepreneur passionate about building practical digital solutions, developing intelligent applications and exploring emerging technologies.
+I'm an Information Technology professional, software developer and technology entrepreneur passionate about building practical digital solutions that solve real-world problems.
 
-I enjoy transforming ideas and real-world challenges into functional software systems through programming, innovation and continuous learning.
+As the Founder of **Code-Break Technologies**, I work on web applications, business systems, database-driven platforms and AI-powered solutions.
 
 ---
 
@@ -14,68 +14,75 @@ I enjoy transforming ideas and real-world challenges into functional software sy
 
 - 🎓 Diploma in Information Technology – Kabarak University.
 - 💻 Founder of Code-Break Technologies.
+- 🌐 Web and Software Application Developer.
 - 🤖 Interested in Artificial Intelligence and intelligent application development.
-- 🌐 Experienced in web application and database-driven system development.
-- 📊 Interested in data operations, information management and digital transformation.
-- 🧩 Exploring Computer-Aided Design and 3D development.
-- 🌍 Based in Kenya, working towards contributing to technology solutions globally.
+- 📊 Experienced in database management and digital solutions.
+- 🌍 Based in Kenya, open to global opportunities and collaboration.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, PHP, JavaScript
-
-**Web Development:** HTML5, CSS3, Responsive Web Design
-
-**Frameworks:** Flask
-
-**Databases:** MySQL, SQLite
-
-**Artificial Intelligence:** AI Applications, Conversational AI, Chatbot Integration, Generative AI
-
-**Development Tools:** Visual Studio Code, XAMPP, phpMyAdmin, Git, GitHub
-
-**Other Areas:** Software Testing, Database Management, System Design, CAD and 3D Development.
+| Category | Technologies |
+|---|---|
+| Programming | Python, PHP, JavaScript |
+| Web Development | HTML5, CSS3, Responsive Design |
+| Frameworks | Flask |
+| Databases | MySQL, SQLite |
+| AI Development | AI Applications, Conversational AI, Chatbot Integration |
+| Tools | Git, GitHub, VS Code, XAMPP, phpMyAdmin |
+| Other Skills | Software Testing, System Design, Database Management |
 
 ---
 
 ## 💼 Featured Projects
 
-### 1. MACE FOODS – Integrated Management System
-A factory and business management application designed to support:
-- Factory operations and receiving.
-- Inventory management.
-- Production and batch traceability.
-- Finished goods management.
-- Sales and dispatch.
-- Departmental access control.
+### 1. AGRI MART – Agricultural E-Commerce Platform
 
-**Technologies:** Python, Flask, MySQL, HTML, CSS, JavaScript.
+A multi-branch agricultural e-commerce platform designed to simplify farm produce shopping and online ordering.
 
-### 2. AGRI MART – Agricultural E-commerce Platform
-A multi-branch agricultural e-commerce application featuring:
+**Features:**
 - Online product catalogue.
 - Shopping cart and checkout.
-- Branch-based inventory.
+- Multi-branch inventory management.
 - Order management.
 - Administrative dashboard.
+- WhatsApp order communication.
 
 **Technologies:** Python, Flask, MySQL, JavaScript.
 
-### 3. Agricultural Extension Platform
-A digital agricultural management platform designed to support agricultural information management, crop and livestock records, extension services and case management.
+🔗 [Live Demo](https://generous-presence-production-80973b9a.up.railway.app)
 
-### 4. LUMEKO AI
-An AI-powered conversational application exploring intelligent digital assistance and conversational user interaction.
+🔗 [Source Code](https://github.com/abelkip/agrimart-agricultural-ecommerce)
 
-### 5. Code-Break AI Chatbot
-An AI chatbot developed for integration into the Code-Break Technologies website to support automated user interaction and information delivery.
+---
 
-### Other Projects
-- GREENCORE AGRIWORKS – Agricultural management solution.
-- TEAFACT – Tea industry digital system.
-- VITALCARE MEDICAL CENTRE – Healthcare digital presence.
+### 2. SAVANNAH TABLE – Restaurant & Hospitality Website
+
+A modern business website developed for a restaurant and hospitality brand.
+
+**Features:**
+- Responsive website design.
+- Restaurant menu presentation.
+- Services and gallery.
+- Reservation enquiries.
+- Customer contact integration.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+🔗 [Live Website](https://savannah-table-kenya.netlify.app)
+
+🔗 [Source Code](https://github.com/abelkip/savannah-table)
+
+---
+
+### 3. SIMBA TOUR & TRAVEL – Tourism Website
+
+A tourism and travel website showcasing Kenya's safari destinations, wildlife experiences and travel adventures.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+🔗 [Source Code](https://github.com/abelkip/simba-tour-travel)
 
 ---
 
@@ -85,23 +92,23 @@ An AI chatbot developed for integration into the Code-Break Technologies website
 - AI Application Development.
 - Software Engineering.
 - Web Application Development.
-- Data Science and Data Operations.
-- Computer-Aided Design.
-- 3D Modelling and Digital Design.
+- Database Management.
 - Intelligent Automation.
 - Digital Transformation.
+- Computer-Aided Design and 3D Development.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in collaborating with developers, technology professionals, organisations and innovators working on meaningful digital solutions.
+I'm interested in collaborating with developers, businesses, technology professionals and organisations working on innovative digital solutions.
 
 - **GitHub:** https://github.com/abelkip
+- **LinkedIn:** https://www.linkedin.com/in/kipruto-abel-38635220a
 - **Email:** kiprutoabel09@gmail.com
 - **Company:** Code-Break Technologies
+- **Company Website:** https://codebreaktechnologies.com
 - **Company Email:** info@codebreaktechnologies.com
 
----
-
-*Innovate. Connect. Transform.*
+### Code-Break Technologies
+**Innovate. Connect. Transform.**
