@@ -107,8 +107,7 @@ I'm interested in collaborating with developers, businesses, technology professi
 - **LinkedIn:** https://www.linkedin.com/in/kipruto-abel-38635220a
 - **Email:** kiprutoabel09@gmail.com
 - **Company:** Code-Break Technologies
-- **Company Website:** https://codebreaktechnologies.com
-- **Company Email:** info@codebreaktechnologies.com
+
 
 ### Code-Break Technologies
 **Innovate. Connect. Transform.**
